@@ -66,7 +66,7 @@ While Qiskit (65.4% current/future usage) and PennyLane (46.2%) remain the most 
 
 Among larger frameworks, Classiq and NVIDIA CUDA-Q also saw major adoption gains, while Windows edged out Mac and Linux as the top OS for accessing quantum software platforms.
 
-
+**Quick note:** The UF team calculated the "current/future usage" percentages directly from the raw data, deduplicating respondents so anyone who both "uses it this year" and "plans to next year" isn't counted twice.
 
 ## 🛠️ [Software](https://unitaryfoundation.github.io/survey-2026/#Software)
 To capture how the quantum software stack is evolving across specialized domains, we structured this year’s software section into [six focused subsections](https://unitaryfoundation.github.io/survey-2026/#Software), including a brand-new deep dive into hybrid workflows.
