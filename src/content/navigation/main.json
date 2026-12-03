@@ -5,16 +5,16 @@
       "link": "",
       "children": [
         {
-          "text": "Apply",
-          "link": "https://unitaryfund.typeform.com/to/j0kAOd?typeform-source=unitary.foundation"
-        },
-        {
-          "text": "Grants",
+          "text": "Accepted Grants",
           "link": "/grants/"
         },
         {
           "text": "Application Guidelines",
           "link": "/application-guidelines/"
+        },
+        {
+          "text": "Apply",
+          "link": "https://unitaryfund.typeform.com/to/j0kAOd?typeform-source=unitary.foundation"
         }
       ]
     },
