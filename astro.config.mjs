@@ -28,8 +28,9 @@ export default defineConfig({
   site: 'https://unitary.foundation',
   compressHTML: true,
   redirects: {
-    '/faq': '/faqs',
-    '/faq.html': '/faqs',
+    '/faq': '/application-guidelines',
+    '/faqs': '/application-guidelines',
+    '/faq.html': '/application-guidelines',
     '/research': '/research/publications',
     '/research.html': '/research/publications',
     '/mitiq': '/research/mitiq',
