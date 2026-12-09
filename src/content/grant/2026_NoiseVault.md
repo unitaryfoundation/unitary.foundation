@@ -7,7 +7,6 @@ country: IN
 tags:
   - error mitigation
   - error correction
-  - 
 ---
 To **Dev Goyal** to develop **NoiseVault**, an open-source library that converts date-pinned, fingerprinted quantum hardware noise profiles into noise models for Qiskit, Cirq, PennyLane, and Stim. This project aims to validate profile accuracy on IBM, IQM, Rigetti, and AQT devices; add loss and leakage noise; and integrate with Mitiq, metriq-gym, and UCC.
 
