@@ -21,7 +21,7 @@ A major outcome of this collaboration is [metriq-qudits](https://github.com/unit
 The released implementation uses an echoed conditional displacement (ECD) gate set and connects gate-parameter optimization, physical control-pulse construction, and displaced-frame simulation. It supports simulated benchmark experiments under ideal conditions and across a range of noise strengths, allowing researchers to examine how compilation and control noise affect performance. A calibration step selects the number of additional Fock levels included above the computational subspace to stabilize compilation. The current workflow runs on CPUs through JAX and provides a foundation for further development toward hardware execution and additional qudit benchmarks. We plan to extend this repository by adding more general qudit benchmarks in the future. We hope it can enable researchers to reproduce simulations, adapt the benchmark to their own studies, and contribute improvements to an evolving community resource for qudit benchmarking.
 
 
-## Ongoing ELPG research
+## Ongoing EPLG research
 Alongside this open-source work, we are developing a cavity-adapted generalization of error per layered gate (EPLG). The usual qubit protocol counts two-qubit gates, which does not directly capture the control cost of single-cavity qudit operations. Our work examines normalization by native control-operation counts and studies the resulting benchmark as a function of encoding dimension, cEPLG(d). We have developed an initial theoretical framework and carried out exploratory single-cavity randomized benchmarking simulations. The goal is to understand how these error mechanisms shape performance as the qudit dimension increases.
 
 
