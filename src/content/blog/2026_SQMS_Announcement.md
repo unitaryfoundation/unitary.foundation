@@ -1,6 +1,6 @@
 ---
 title: "Open-Source Qudit Benchmarking: Inside Unitary Foundation’s Collaboration with SQMS"
-author: Changhao Li
+author: Changhao Li, Ben Castanon, Veena Vijayakumar
 day: 14
 month: 12
 year: 2026
