@@ -7,6 +7,11 @@ country: CA
 tags:
   - simulator
   - machine learning
+  - optimization
+  - benchmarking
+  - fermion
+  - manybody physics
+  - pennylane
   - python
 ---
 
@@ -16,6 +21,6 @@ To **Jérémie Gince** to develop **MatchCake 2.0**, extending the open-source P
 [Repository](https://github.com/MatchCake/MatchCake)  
 [PyPI](https://pypi.org/project/matchcake)  
 [Blog Post](https://pennylane.ai/blog/2026/06/benchmarking-quantum-machine-learning-with-matchcake)  
-Related Papers: https://joss.theoj.org/papers/10.21105/joss.11033 and https://arxiv.org/abs/2404.19032
+Related Papers: [MatchCake (JOSS)](https://joss.theoj.org/papers/10.21105/joss.11033) and [Combinatorial optimization with Majorana fermions](https://arxiv.org/abs/2612.04502)
 
 **Project Champions:** Ryan Shaffer, Jake Malliaros, Alessandro Cosentino 
