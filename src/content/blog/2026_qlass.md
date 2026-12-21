@@ -19,9 +19,9 @@ Two years ago, we [announced](https://unitary.foundation/posts/2024_qlass/) that
 QLASS (Quantum Glass-based Photonic Integrated Circuits) is a [Horizon Europe project](https://cordis.europa.eu/project/id/101135876) that brings together academic and industrial partners from Italy, France, and Germany to develop glass-based photonic integrated circuits and the software to run them as quantum computing platforms. Unitary Foundation has led Work Package 5, coordinating the theory and software work across the consortium. The partners last met in Montpellier on March 10, 2026, for the consortium meeting, posing as a reminder of how highly interdisciplinary this consortium is and how important it can be to meet face to face to explore ideas.
  
 <figure style="display: flex; flex-direction: column; align-items: center;">
-  <img src="/images/2026_qlass/qlass_montpellier.jpg" width="700" alt="Six people sitting around a round table with laptops, in a room with floor-to-ceiling windows overlooking trees, during a working session."/>
+  <img src="/images/2026_qlass/qlass_montpellier.jpg" width="700" alt="Six people sitting around a round table with laptops, in a room at CNRS Montpellier overlooking trees, during a working session."/>
   <figcaption style="text-align: center; font-style: italic; color: gray; max-width: 700px;">
-    A working session on theory and software during the QLASS consortium meeting in Montpellier, March 2026.
+    A working session on theory, software and experimental validation during the QLASS consortium meeting at Institut Charles Gerhardt (CNRS) in Montpellier, March 2026.
   </figcaption>
 </figure>
  
