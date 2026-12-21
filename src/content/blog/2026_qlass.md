@@ -1,7 +1,7 @@
 ---
 title: "QLASS: from open-source software to a quantum chemistry experiment on a photonic chip"
 author: Nathan Shammah, Farrokh Labib, Mariam Gassama
-day: 18
+day: 21
 month: 12
 year: 2026
 tags:
