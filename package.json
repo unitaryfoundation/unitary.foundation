@@ -48,7 +48,7 @@
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
     "react-responsive": "^10.0.1",
-    "react-use": "^17.6.0",
+    "react-use": "^17.6.1",
     "rehype-katex": "^7.0.1",
     "remark-directive": "^4.0.0",
     "remark-gfm": "^4.0.1",
